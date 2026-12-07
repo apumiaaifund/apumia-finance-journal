@@ -1,3 +1,5 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/apumiaaifund/apumia-finance-journal)](https://m8ven.ai/mcp/apumiaaifund/apumia-finance-journal?s=readme)
+
 <p align="center"><img src="assets/logo.svg" alt="logo" width="400"></p>
 
 ![PROVEN](https://img.shields.io/badge/PROVEN-9%20passed-brightgreen)
